@@ -15,6 +15,8 @@ All server side arguments are discussed here
 | ---- | :----: | :--: | -------- |
 | server_address | 127.0.0.1:8080 | str | Use this flag to setup the listen interface for the server. All clients will connect to this address. |
 | config_file | No default | str | Use this flag to specify the configurations file in YAML format. |
+
+Refer to this minimal [example run](https://github.com/usamazf/flower-PoisonAttack/wiki/Example-Run) in order to fully understand the correct usage of these flags.
 | log_host | No default | str | Use this flag to specify the address for the log handling server. Optional and left blank in most cases. |
 
 
